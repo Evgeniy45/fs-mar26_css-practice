@@ -1,0 +1,20 @@
+.people {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    row-gap: 40px;
+    column-gap: 15px; 
+    justify-content: center;
+    
+    margin: 0;
+    padding: 30px 0 0;
+
+    @include onMiniTablet {
+        grid-template-columns: repeat(2, 200px);
+        column-gap: 30px;
+    }
+
+    @include onDesktop {
+        grid-template-columns: repeat(4, 200px);
+    }
+
+}
